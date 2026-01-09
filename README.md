@@ -15,10 +15,10 @@ Optimize your Windows system for gaming, stability, and performance with just a 
 Open **PowerShell as Administrator** and run:
 
 ```powershell
-irm https://raw.githubusercontent.com/YOUR-USERNAME/SystemOptimizer/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/uwukittensx3-prog/SystemOptimizer/main/install.ps1 | iex
 ```
 
-*Replace `YOUR-USERNAME` with your GitHub username*
+*Replace `uwukittensx3-prog` with your GitHub username*
 
 ---
 
@@ -226,5 +226,6 @@ This tool modifies system settings. While all changes are reversible, use at you
 If you found this tool helpful, please consider giving it a star ⭐
 
 ---
+
 
 **Made with ❤️ for the Windows optimization community**
