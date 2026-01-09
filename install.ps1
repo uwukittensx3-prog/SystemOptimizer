@@ -6,7 +6,7 @@
 .DESCRIPTION
     Downloads and launches the System Optimizer GUI tool
 .NOTES
-    One-liner: irm https://raw.githubusercontent.com/YOUR-USERNAME/SystemOptimizer/main/install.ps1 | iex
+    One-liner: irm https://raw.githubusercontent.com/uwukittensx3-prog/SystemOptimizer/main/install.ps1 | iex
 #>
 
 $ErrorActionPreference = "Stop"
@@ -132,4 +132,5 @@ if ($response -eq 'Y' -or $response -eq 'y') {
     Write-Host ""
     Write-Host "Press any key to exit..." -ForegroundColor Gray
     $null = $Host.UI.RawUI.ReadKey("NoEcho,IncludeKeyDown")
+
 }
